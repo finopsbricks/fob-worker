@@ -1,5 +1,8 @@
 # @fob/cli v3 — WIP
 
+## Status: NOT STARTED
+## Priority: P4: local multi-step process runs were never built; runs go through the orchestrator and `steps run` covers one step
+
 Local process execution and enhanced debugging.
 
 **Repo:** https://github.com/finopsbricks/cli

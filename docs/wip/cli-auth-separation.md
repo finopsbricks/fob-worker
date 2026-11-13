@@ -1,6 +1,7 @@
 # CLI Auth Separation: .env.cli
 
 **Status:** OBSOLETE
+## Priority: P4: obsolete; replaced by the unified orchestrator credentials in lib-worker
 **Created:** 2026-03-02
 **Superseded by:** worker-auth-migration in lib-worker (unified `ORCHESTRATOR_API_KEY/SECRET` for both worker process and CLI — no separate credential file needed)
 

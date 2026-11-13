@@ -1,5 +1,8 @@
 # @fob/cli v2 — Complete
 
+## Status: COMPLETE
+## Priority: P4: v2 is done; its one open item moved to v3
+
 Expand the fob CLI with orchestrator integration and additional developer tools.
 
 **Repo:** https://github.com/finopsbricks/cli

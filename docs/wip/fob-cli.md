@@ -1,5 +1,8 @@
 # @fob/cli — COMPLETE
 
+## Status: COMPLETE
+## Priority: P4: v1 is done; nothing open
+
 Developer CLI for FinOpsBricks process engine workers.
 
 **Repo:** https://github.com/finopsbricks/cli (package name: `@fob/cli`)
