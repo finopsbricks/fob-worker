@@ -6,6 +6,7 @@ status: NOT STARTED
 
 ## Status: NOT STARTED
 ## Priority: P4: `fob-orc stations run` already takes step overrides and `--scenario`
+## Bet: first-class-cli
 
 Extend `fob stations run <id>` so operators can trigger a station with one-shot step-config overrides (e.g. `--today_override=2026-06-05`) or a saved scenario file. Execution still happens on the orchestrator-dispatched worker — the CLI does not run anything locally. Overrides are recorded on the work record for audit/repro.
 

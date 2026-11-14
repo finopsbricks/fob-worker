@@ -2,6 +2,7 @@
 
 ## Status: IN PROGRESS (~80%)
 ## Priority: P4: `fob-orc stations push --force` already creates a missing id; only tests were left
+## Bet: first-class-cli
 
 Add a `--force` flag to `fob processes push` that creates a process when the ID doesn't exist remotely (404 on PUT). Requires the orchestrator API to accept a client-specified `id` on POST, so the same config file works across environments without ID drift.
 

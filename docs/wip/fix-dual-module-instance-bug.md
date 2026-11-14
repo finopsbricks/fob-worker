@@ -2,6 +2,7 @@
 
 ## Status: IN PROGRESS (~90%)
 ## Priority: P3: the fix shipped; only verification runs and loader tests are left
+## Bet: first-class-cli
 
 Remove `@fob/lib-worker` from the CLI's own `package.json` dependencies. The CLI always runs inside a worker repo, so it should import lib-worker functions from the worker's `node_modules/` — ensuring a single module instance and eliminating the dual-instance state bug.
 

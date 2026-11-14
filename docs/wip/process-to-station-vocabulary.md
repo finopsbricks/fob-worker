@@ -2,6 +2,7 @@
 
 ## Status: IN PROGRESS (~99%) — Phases 1–5 done. WIP can be deleted after the next release commit (`/code:release`).
 ## Priority: P4: rename phases 1-5 are done; only deleting the WIP after a release is left
+## Bet: first-class-cli
 
 Hard rename of the CLI's vocabulary from "process" to "station" to match the architecture's new factory-floor metaphor. The orchestrator database and HTTP API still use "process" and are out of scope — HTTP path literals in `src/utils/orchestrator.js` stay as `/api/v1/processes/*`, but every JS symbol and user-facing string in the CLI becomes `station`.
 
