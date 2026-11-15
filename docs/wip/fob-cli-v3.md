@@ -2,6 +2,7 @@
 
 ## Status: NOT STARTED
 ## Priority: P4: local multi-step process runs were never built; runs go through the orchestrator and `steps run` covers one step
+## Bet: first-class-cli
 
 Local process execution and enhanced debugging.
 
