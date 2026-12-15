@@ -9,7 +9,7 @@
 ## Summary
 
 `.gitignore` lists `CLAUDE.md`. The file exists on disk and every session reads it, but git
-does not track it; it reaches the Linux machine only through Unison.
+does not track it; it reaches the other machine only through a file sync.
 
 ## What We Hit
 
