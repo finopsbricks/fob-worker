@@ -13,8 +13,7 @@ does not track it; it reaches the Linux machine only through Unison.
 
 ## What We Hit
 
-Found in the thin CLAUDE.md rollout, 2026-12-16 (standards-engineer WIP
-`thin-claude-md-pattern.md`, in `alex/va/standards-engineer`).
+Found in the thin CLAUDE.md rollout, 2026-12-16 (standards-engineer, engineering-standards decision `0003`).
 
 - `.gitignore`: `CLAUDE.md`. The thin CLAUDE.md written in the rollout is not committed;
   neither was the old one.
