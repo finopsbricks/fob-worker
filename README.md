@@ -1,6 +1,6 @@
 # fob-worker
 
-Run and debug [FinOpsBricks Orchestrator](https://orchestrator.finopsbricks.com) worker steps on your own machine, and see what's sitting in each station's bins.
+Run and debug the steps of a FinOpsBricks worker repo on your own machine, and see what's sitting in each station's bins.
 
 ```bash
 npm install -g @finopsbricks/fob-worker
