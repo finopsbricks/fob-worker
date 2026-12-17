@@ -2,7 +2,7 @@
 
 ## Status: NOT STARTED
 ## Priority: P4: internal smells, not user-facing bugs; the commands work
-## Bet: first-class-cli
+## Project: cli
 
 Three CLI consistency warts surfaced during an inconsistency sweep of `fob lines`, `fob processes`, `fob stations`. They are not user-facing bugs (commands work; tests would pass) but each represents a smell that could turn into a real bug later, especially around dependency representation.
 

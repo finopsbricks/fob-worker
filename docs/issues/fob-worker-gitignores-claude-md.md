@@ -2,7 +2,7 @@
 
 ## Status: OPEN
 ## Priority: P4: no user is affected; a change to the file cannot be reviewed or undone
-## Bet: none
+## Project: cli
 ## App: fob-worker
 ## Role: sor-engineer
 

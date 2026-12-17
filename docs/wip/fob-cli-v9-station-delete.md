@@ -2,7 +2,7 @@
 
 ## Status: NOT STARTED
 ## Priority: P4: `stations delete` now exists in fob-orc; stub cleanup is tracked in factory-alex
-## Bet: first-class-cli
+## Project: cli
 
 Add a `fob stations delete <id>` command to delete a station definition from the orchestrator. Intended for removing stub/unused stations that were never implemented.
 

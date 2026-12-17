@@ -1,7 +1,7 @@
 # CLI help conventions — how other CLIs list subcommands
 
 ## Priority: P3: fob-worker's help repeats the prefix on every row; it works, it's noisy
-## Bet: first-class-cli
+## Project: cli
 
 Working notes for the `fob-worker` help-output cleanup. Question being answered:
 **should the command prefix be repeated on every row of a command list?**

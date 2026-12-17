@@ -5,7 +5,7 @@ Making `fob-worker`'s help output readable. Two problems, one already fixed.
 **Status:** problem 1 fixed and committed (`95c0e40`). Problem 2 designed and
 prototyped, not implemented.
 ## Priority: P3: help output is still hard to scan in places; the second fix is designed but not built
-## Bet: first-class-cli
+## Project: cli
 
 Companion doc: [`cli-help-conventions.md`](./cli-help-conventions.md) — survey of
 how kubectl / gh / docker / git / npm format their command lists.
